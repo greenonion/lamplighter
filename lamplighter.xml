@@ -3,7 +3,7 @@
   <channel>
     <title>The Lamplighter</title>
     <link>https://github.com/greenonion/lamplighter</link>
-    <atom:link href="https://greenonion.github.io/lamplighter/lamplighter.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://www.nikosfertakis.com/lamplighter/lamplighter.xml" rel="self" type="application/rss+xml" />
     <description>Essays, criticism, and reportage worth sitting down for.</description>
     <pubDate>Fri, 18 Dec 2026 11:00:00 GMT</pubDate>
     <item>

@@ -4,7 +4,7 @@
 
 `lamplighter.xml` is a static RSS snapshot: 30 editorial picks from 19 publications, with original article URLs, dates and source labels but no excerpts. Length was not measured for every article. Γαστρονόμος entries tagged `Sponsored` were excluded. There is no update script or schedule yet.
 
-To try it in Reader, paste `https://greenonion.github.io/lamplighter/lamplighter.xml` into **Manage feeds → Add feeds**. GitHub Pages serves the snapshot from the `main` branch. Reader can't subscribe to a local XML file. The snapshot doesn't use Dinnertime or require any change to the Bear Blog or DNS.
+To try it in Reader, paste `https://www.nikosfertakis.com/lamplighter/lamplighter.xml` into **Manage feeds → Add feeds**. GitHub Pages serves the snapshot from the `main` branch. Reader can't subscribe to a local XML file. The snapshot doesn't use Dinnertime or require any change to the Bear Blog or DNS.
 
 ## Individual-feed trial (optional)
 
