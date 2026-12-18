@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Longreads trial</title>
+  </head>
+  <body>
+    <outline type="rss" text="London Review of Books" title="London Review of Books" xmlUrl="https://www.lrb.co.uk/feeds/rss" htmlUrl="https://www.lrb.co.uk/" />
+    <outline type="rss" text="The New Yorker — Reporting" title="The New Yorker — Reporting" xmlUrl="https://www.newyorker.com/feed/magazine/reporting/rss" htmlUrl="https://www.newyorker.com/" />
+    <outline type="rss" text="The Guardian Long Read" title="The Guardian Long Read" xmlUrl="https://www.theguardian.com/news/series/the-long-read/rss" htmlUrl="https://www.theguardian.com/news/series/the-long-read" />
+    <outline type="rss" text="The Quietus — Opinion &amp; Essays" title="The Quietus — Opinion &amp; Essays" xmlUrl="https://thequietus.com/columns/opinion-and-essays/feed/" htmlUrl="https://thequietus.com/" />
+    <outline type="rss" text="Aquarium Drunkard" title="Aquarium Drunkard" xmlUrl="https://aquariumdrunkard.com/feed/" htmlUrl="https://aquariumdrunkard.com/" />
+    <outline type="rss" text="The Public Domain Review" title="The Public Domain Review" xmlUrl="https://publicdomainreview.org/rss.xml" htmlUrl="https://publicdomainreview.org/essays/" />
+    <outline type="rss" text="Smithsonian — History" title="Smithsonian — History" xmlUrl="https://www.smithsonianmag.com/rss/history/" htmlUrl="https://www.smithsonianmag.com/history/" />
+    <outline type="rss" text="Places Journal" title="Places Journal" xmlUrl="https://feeds.feedburner.com/PlacesJournal" htmlUrl="https://placesjournal.org/" />
+    <outline type="rss" text="Aeon — Essays" title="Aeon — Essays" xmlUrl="https://aeon.co/essays/feed.rss" htmlUrl="https://aeon.co/essays" />
+    <outline type="rss" text="The Point" title="The Point" xmlUrl="https://thepointmag.com/feed/" htmlUrl="https://thepointmag.com/" />
+    <outline type="rss" text="Nautilus" title="Nautilus" xmlUrl="https://nautil.us/feed" htmlUrl="https://nautil.us/" />
+    <outline type="rss" text="Quanta Magazine" title="Quanta Magazine" xmlUrl="https://www.quantamagazine.org/feed/" htmlUrl="https://www.quantamagazine.org/" />
+    <outline type="rss" text="Outside" title="Outside" xmlUrl="https://www.outsideonline.com/feed/?scope=anon" htmlUrl="https://www.outsideonline.com/tag/outside-features/" />
+    <outline type="rss" text="Blackbird Spyplane" title="Blackbird Spyplane" xmlUrl="https://www.blackbirdspyplane.com/feed" htmlUrl="https://www.blackbirdspyplane.com/" />
+    <outline type="rss" text="Vestoj" title="Vestoj" xmlUrl="https://vestoj.com/feed/" htmlUrl="https://vestoj.com/" />
+    <outline type="rss" text="The Books' Journal — Κριτικές" title="The Books' Journal — Κριτικές" xmlUrl="https://booksjournal.gr/kritikes?format=feed&amp;type=rss" htmlUrl="https://booksjournal.gr/kritikes" />
+    <outline type="rss" text="Ο Αναγνώστης — Θέματα" title="Ο Αναγνώστης — Θέματα" xmlUrl="https://www.oanagnostis.gr/category/themata-afieromata/feed/" htmlUrl="https://www.oanagnostis.gr/category/themata-afieromata/" />
+    <outline type="rss" text="LiFO — Πολιτισμός" title="LiFO — Πολιτισμός" xmlUrl="https://www.lifo.gr/rss/culture" htmlUrl="https://www.lifo.gr/culture" />
+    <outline type="rss" text="Γαστρονόμος — Τοπικές Κουζίνες" title="Γαστρονόμος — Τοπικές Κουζίνες" xmlUrl="https://www.gastronomos.gr/topikes-kouzines/feed/" htmlUrl="https://www.gastronomos.gr/topikes-kouzines/" />
+  </body>
+</opml>
