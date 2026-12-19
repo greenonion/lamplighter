@@ -1,0 +1,92 @@
+name: Update The Lamplighter
+
+'on':
+  schedule:
+    - cron: '15 6 * * *'
+      timezone: Europe/Athens
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions: {}
+
+concurrency:
+  group: lamplighter-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    outputs:
+      deploy: ${{ steps.publication.outputs.deploy }}
+    steps:
+      - name: Check out the current feed
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+          persist-credentials: ${{ github.event_name != 'push' }}
+
+      - name: Set up Python
+        uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.11'
+
+      - name: Check selection and publishing
+        run: PYTHONDONTWRITEBYTECODE=1 python -m unittest -v test_refresh test_preview
+
+      - name: Refresh and save new articles
+        if: github.event_name != 'push'
+        shell: bash
+        run: |
+          PYTHONDONTWRITEBYTECODE=1 python refresh.py
+          if ! git diff --quiet -- lamplighter.xml; then
+            git add -- lamplighter.xml
+            git -c user.name='github-actions[bot]' \
+                -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+                commit -m 'Update The Lamplighter feed'
+            git push origin HEAD:main
+          fi
+
+      - name: Check whether Pages needs an update
+        id: publication
+        shell: bash
+        run: |
+          # Compare live bytes too: a previous deployment may have failed after saving the feed.
+          if [[ "$GITHUB_EVENT_NAME" != push ]] &&
+             curl --fail --silent --show-error --location --max-time 20 \
+               'https://www.nikosfertakis.com/lamplighter/lamplighter.xml' | cmp -s lamplighter.xml -; then
+            echo 'deploy=false' >> "$GITHUB_OUTPUT"
+          else
+            echo 'deploy=true' >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Prepare the static site
+        if: steps.publication.outputs.deploy == 'true'
+        run: |
+          mkdir _site
+          cp index.html lantern.png lamplighter.xml _site/
+
+      - name: Upload the Pages artifact
+        if: steps.publication.outputs.deploy == 'true'
+        uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: needs.build.outputs.deploy == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
