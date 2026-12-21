@@ -5,7 +5,7 @@
     <link>https://www.nikosfertakis.com/lamplighter/</link>
     <atom:link href="https://www.nikosfertakis.com/lamplighter/lamplighter.xml" rel="self" type="application/rss+xml" />
     <description>Essays, criticism, and reportage worth sitting down for.</description>
-    <pubDate>Fri, 18 Dec 2026 11:00:00 GMT</pubDate>
+    <pubDate>Mon, 21 Dec 2026 11:00:00 GMT</pubDate>
     <image>
       <url>https://www.nikosfertakis.com/lamplighter/lantern.png</url>
       <title>The Lamplighter</title>
@@ -13,6 +13,68 @@
       <width>112</width>
       <height>112</height>
     </image>
+    <lastBuildDate>Mon, 21 Dec 2026 11:44:03 GMT</lastBuildDate>
+    <item>
+      <title>The New Yorker · How The Onion Took Over Infowars</title>
+      <link>https://www.newyorker.com/magazine/2026/12/28/area-man-buys-paper</link>
+      <guid isPermaLink="true">https://www.newyorker.com/magazine/2026/12/28/area-man-buys-paper</guid>
+      <pubDate>Mon, 21 Dec 2026 11:00:00 GMT</pubDate>
+      <dc:creator>Ariel Levy</dc:creator>
+      <category>The New Yorker</category>
+      <source url="https://www.newyorker.com/feed/magazine/reporting/rss">The New Yorker</source>
+    </item>
+    <item>
+      <title>The New Yorker · What Mikey February Is Thinking</title>
+      <link>https://www.newyorker.com/magazine/2026/12/28/what-mikey-february-is-thinking</link>
+      <guid isPermaLink="true">https://www.newyorker.com/magazine/2026/12/28/what-mikey-february-is-thinking</guid>
+      <pubDate>Mon, 21 Dec 2026 11:00:00 GMT</pubDate>
+      <dc:creator>William Finnegan</dc:creator>
+      <category>The New Yorker</category>
+      <source url="https://www.newyorker.com/feed/magazine/reporting/rss">The New Yorker</source>
+    </item>
+    <item>
+      <title>Aeon · The hominin in the mirror</title>
+      <link>https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us</link>
+      <guid isPermaLink="true">https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us</guid>
+      <pubDate>Mon, 21 Dec 2026 11:00:00 GMT</pubDate>
+      <dc:creator>Peter Sahlins</dc:creator>
+      <category>Aeon</category>
+      <source url="https://aeon.co/essays/feed.rss">Aeon</source>
+    </item>
+    <item>
+      <title>LiFO · Φώτης Σεργουλόπουλος: «Δεν υπάρχει μεγαλύτερο τραύμα από το να σε απορρίψει ο γονιός σου»</title>
+      <link>https://www.lifo.gr/culture/theatro/fotis-sergoylopoylos-den-yparhei-megalytero-trayma-apo-na-se-aporripsei-o-gonios</link>
+      <guid isPermaLink="true">https://www.lifo.gr/culture/theatro/fotis-sergoylopoylos-den-yparhei-megalytero-trayma-apo-na-se-aporripsei-o-gonios</guid>
+      <pubDate>Mon, 21 Dec 2026 05:00:03 GMT</pubDate>
+      <category>LiFO</category>
+      <source url="https://www.lifo.gr/rss/culture">LiFO</source>
+    </item>
+    <item>
+      <title>LiFO · O άνθρωπος που βρήκε το χρυσάφι του Κροίσου</title>
+      <link>https://www.lifo.gr/culture/arxaiologia/pethane-o-anthropos-poy-brike-hrysafi-toy-kroisoy-i-istoria-toy</link>
+      <guid isPermaLink="true">https://www.lifo.gr/culture/arxaiologia/pethane-o-anthropos-poy-brike-hrysafi-toy-kroisoy-i-istoria-toy</guid>
+      <pubDate>Sun, 20 Dec 2026 18:51:51 GMT</pubDate>
+      <category>LiFO</category>
+      <source url="https://www.lifo.gr/rss/culture">LiFO</source>
+    </item>
+    <item>
+      <title>Nautilus · Self-Driving Labs Will Revolutionize How New Materials Are Discovered</title>
+      <link>https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766/</link>
+      <guid isPermaLink="true">https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766/</guid>
+      <pubDate>Sun, 20 Dec 2026 13:00:00 GMT</pubDate>
+      <dc:creator>Rachel Brazil</dc:creator>
+      <category>Nautilus</category>
+      <source url="https://nautil.us/feed">Nautilus</source>
+    </item>
+    <item>
+      <title>Outside · 50 Years Later, These Historic Everest Photos Show How Much Has Changed</title>
+      <link>https://www.outsideonline.com/outdoor-adventure/everest/everest-1976-american-expedition-photos/</link>
+      <guid isPermaLink="true">https://www.outsideonline.com/outdoor-adventure/everest/everest-1976-american-expedition-photos/</guid>
+      <pubDate>Sun, 20 Dec 2026 10:12:42 GMT</pubDate>
+      <dc:creator>Darah Aldridge</dc:creator>
+      <category>Outside</category>
+      <source url="https://www.outsideonline.com/feed/?scope=anon">Outside</source>
+    </item>
     <item>
       <title>The Books' Journal · Μαχητικός φιλελευθερισμός</title>
       <link>https://booksjournal.gr/kritikes/koinonia/6445-maxitikos-fileleftherismos</link>
