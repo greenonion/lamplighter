@@ -5,7 +5,7 @@
     <link>https://www.nikosfertakis.com/lamplighter/</link>
     <atom:link href="https://www.nikosfertakis.com/lamplighter/lamplighter.xml" rel="self" type="application/rss+xml" />
     <description>Essays, criticism, and reportage worth sitting down for.</description>
-    <pubDate>Mon, 21 Dec 2026 11:00:00 GMT</pubDate>
+    <pubDate>Tue, 22 Dec 2026 11:00:00 GMT</pubDate>
     <image>
       <url>https://www.nikosfertakis.com/lamplighter/lantern.png</url>
       <title>The Lamplighter</title>
@@ -13,7 +13,76 @@
       <width>112</width>
       <height>112</height>
     </image>
-    <lastBuildDate>Mon, 21 Dec 2026 11:44:03 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 11:28:15 GMT</lastBuildDate>
+    <item>
+      <title>Aeon · Mapping our dynamic minds</title>
+      <link>https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness</link>
+      <guid isPermaLink="true">https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness</guid>
+      <pubDate>Tue, 22 Dec 2026 11:00:00 GMT</pubDate>
+      <dc:creator>Morten L Kringelbach &amp; Gustavo Deco</dc:creator>
+      <category>Aeon</category>
+      <source url="https://aeon.co/essays/feed.rss">Aeon</source>
+    </item>
+    <item>
+      <title>Outside · Inside the Fight for Grand Staircase-Escalante</title>
+      <link>https://www.outsideonline.com/outdoor-adventure/environment/grand-staircase-escalante-national-monument-shrink/</link>
+      <guid isPermaLink="true">https://www.outsideonline.com/outdoor-adventure/environment/grand-staircase-escalante-national-monument-shrink/</guid>
+      <pubDate>Tue, 22 Dec 2026 10:10:19 GMT</pubDate>
+      <dc:creator>awise</dc:creator>
+      <category>Outside</category>
+      <source url="https://www.outsideonline.com/feed/?scope=anon">Outside</source>
+    </item>
+    <item>
+      <title>The Guardian Long Read · The WhatsApp trap: have hundreds of young people accused of blasphemy in Pakistan been framed?</title>
+      <link>https://www.theguardian.com/news/2026/dec/22/the-whatsapp-trap-have-hundreds-of-young-people-accused-of-blasphemy-in-pakistan-been-framed</link>
+      <guid isPermaLink="true">https://www.theguardian.com/news/2026/dec/22/the-whatsapp-trap-have-hundreds-of-young-people-accused-of-blasphemy-in-pakistan-been-framed</guid>
+      <pubDate>Tue, 22 Dec 2026 05:00:54 GMT</pubDate>
+      <dc:creator>Betsy Joles</dc:creator>
+      <category>The Guardian Long Read</category>
+      <source url="https://www.theguardian.com/news/series/the-long-read/rss">The Guardian Long Read</source>
+    </item>
+    <item>
+      <title>Quanta Magazine · Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling</title>
+      <link>https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</link>
+      <guid isPermaLink="true">https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/</guid>
+      <pubDate>Mon, 21 Dec 2026 16:25:56 GMT</pubDate>
+      <dc:creator>Erica Klarreich</dc:creator>
+      <category>Quanta Magazine</category>
+      <source url="https://www.quantamagazine.org/feed/">Quanta Magazine</source>
+    </item>
+    <item>
+      <title>LiFO · Το «ριφιφί του αιώνα» δεν εξιχνιάστηκε ποτέ</title>
+      <link>https://www.lifo.gr/culture/arxaiologia/rififi-toy-aiona-den-exihniastike-pote</link>
+      <guid isPermaLink="true">https://www.lifo.gr/culture/arxaiologia/rififi-toy-aiona-den-exihniastike-pote</guid>
+      <pubDate>Mon, 21 Dec 2026 13:48:45 GMT</pubDate>
+      <category>LiFO</category>
+      <source url="https://www.lifo.gr/rss/culture">LiFO</source>
+    </item>
+    <item>
+      <title>Nautilus · A Radical Twist on Gaia, Fifty Years Later</title>
+      <link>https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779/</link>
+      <guid isPermaLink="true">https://nautil.us/a-radical-twist-on-gaia-fifty-years-later-1287779/</guid>
+      <pubDate>Mon, 21 Dec 2026 13:00:00 GMT</pubDate>
+      <dc:creator>Elena Kazamia</dc:creator>
+      <category>Nautilus</category>
+      <source url="https://nautil.us/feed">Nautilus</source>
+    </item>
+    <item>
+      <title>Smithsonian · Fifteen Fascinating Finds Revealed in 2026, From an Unopened Wardrobe in Pompeii to a Lost Georgia O'Keeffe Masterpiece</title>
+      <link>https://www.smithsonianmag.com/history/fifteen-fascinating-finds-revealed-in-2026-from-an-unopened-wardrobe-in-pompeii-to-a-lost-georgia-okeeffe-masterpiece-180990053/</link>
+      <guid isPermaLink="true">https://www.smithsonianmag.com/history/fifteen-fascinating-finds-revealed-in-2026-from-an-unopened-wardrobe-in-pompeii-to-a-lost-georgia-okeeffe-masterpiece-180990053/</guid>
+      <pubDate>Mon, 21 Dec 2026 12:45:00 GMT</pubDate>
+      <category>Smithsonian</category>
+      <source url="https://www.smithsonianmag.com/rss/history/">Smithsonian</source>
+    </item>
+    <item>
+      <title>The Books' Journal · Βιβλία για τα Χριστούγεννα</title>
+      <link>https://booksjournal.gr/kritikes/6453-vivlia-gia-ta-xristoygenna</link>
+      <guid isPermaLink="true">https://booksjournal.gr/kritikes/6453-vivlia-gia-ta-xristoygenna</guid>
+      <pubDate>Sun, 20 Dec 2026 22:26:47 GMT</pubDate>
+      <category>The Books' Journal</category>
+      <source url="https://booksjournal.gr/kritikes?format=feed&amp;type=rss">The Books' Journal</source>
+    </item>
     <item>
       <title>The New Yorker · How The Onion Took Over Infowars</title>
       <link>https://www.newyorker.com/magazine/2026/12/28/area-man-buys-paper</link>
