@@ -5,7 +5,7 @@
     <link>https://www.nikosfertakis.com/lamplighter/</link>
     <atom:link href="https://www.nikosfertakis.com/lamplighter/lamplighter.xml" rel="self" type="application/rss+xml" />
     <description>Essays, criticism, and reportage worth sitting down for.</description>
-    <pubDate>Tue, 22 Dec 2026 11:00:00 GMT</pubDate>
+    <pubDate>Wed, 23 Dec 2026 10:14:59 GMT</pubDate>
     <image>
       <url>https://www.nikosfertakis.com/lamplighter/lantern.png</url>
       <title>The Lamplighter</title>
@@ -13,7 +13,33 @@
       <width>112</width>
       <height>112</height>
     </image>
-    <lastBuildDate>Tue, 22 Dec 2026 11:28:15 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 11:24:55 GMT</lastBuildDate>
+    <item>
+      <title>Outside · The Most Popular Outdoor Gear of 2026, According to Outside Readers</title>
+      <link>https://www.outsideonline.com/outdoor-gear/gear-news/most-shopped-gear-outside-2026/</link>
+      <guid isPermaLink="true">https://www.outsideonline.com/outdoor-gear/gear-news/most-shopped-gear-outside-2026/</guid>
+      <pubDate>Wed, 23 Dec 2026 10:14:59 GMT</pubDate>
+      <dc:creator>ezazo</dc:creator>
+      <category>Outside</category>
+      <source url="https://www.outsideonline.com/feed/?scope=anon">Outside</source>
+    </item>
+    <item>
+      <title>Blackbird Spyplane · What if your clothes never touched your body?</title>
+      <link>https://www.blackbirdspyplane.com/p/what-if-your-clothes-never-touched</link>
+      <guid isPermaLink="true">https://www.blackbirdspyplane.com/p/what-if-your-clothes-never-touched</guid>
+      <pubDate>Tue, 22 Dec 2026 12:01:25 GMT</pubDate>
+      <dc:creator>Blackbird Spyplane</dc:creator>
+      <category>Blackbird Spyplane</category>
+      <source url="https://www.blackbirdspyplane.com/feed">Blackbird Spyplane</source>
+    </item>
+    <item>
+      <title>The Books' Journal · Βιβλία για τα Χριστούγεννα</title>
+      <link>https://booksjournal.gr/kritikes/14578-vivlia-gia-ta-xristoygenna</link>
+      <guid isPermaLink="true">https://booksjournal.gr/kritikes/14578-vivlia-gia-ta-xristoygenna</guid>
+      <pubDate>Sun, 20 Dec 2026 22:26:47 GMT</pubDate>
+      <category>The Books' Journal</category>
+      <source url="https://booksjournal.gr/kritikes?format=feed&amp;type=rss">The Books' Journal</source>
+    </item>
     <item>
       <title>Aeon · Mapping our dynamic minds</title>
       <link>https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness</link>
