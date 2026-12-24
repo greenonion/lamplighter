@@ -5,7 +5,7 @@
     <link>https://www.nikosfertakis.com/lamplighter/</link>
     <atom:link href="https://www.nikosfertakis.com/lamplighter/lamplighter.xml" rel="self" type="application/rss+xml" />
     <description>Essays, criticism, and reportage worth sitting down for.</description>
-    <pubDate>Wed, 23 Dec 2026 10:14:59 GMT</pubDate>
+    <pubDate>Thu, 24 Dec 2026 11:00:00 GMT</pubDate>
     <image>
       <url>https://www.nikosfertakis.com/lamplighter/lantern.png</url>
       <title>The Lamplighter</title>
@@ -13,7 +13,59 @@
       <width>112</width>
       <height>112</height>
     </image>
-    <lastBuildDate>Wed, 23 Dec 2026 11:24:55 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 11:25:11 GMT</lastBuildDate>
+    <item>
+      <title>Aeon · What is a non-foolish risk?</title>
+      <link>https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk</link>
+      <guid isPermaLink="true">https://aeon.co/essays/to-flourish-you-need-the-right-theory-of-risk</guid>
+      <pubDate>Thu, 24 Dec 2026 11:00:00 GMT</pubDate>
+      <dc:creator>Duncan Pritchard</dc:creator>
+      <category>Aeon</category>
+      <source url="https://aeon.co/essays/feed.rss">Aeon</source>
+    </item>
+    <item>
+      <title>The Guardian Long Read · The best of the long read in 2026</title>
+      <link>https://www.theguardian.com/news/2026/dec/24/the-best-of-the-long-read-in-2026</link>
+      <guid isPermaLink="true">https://www.theguardian.com/news/2026/dec/24/the-best-of-the-long-read-in-2026</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:52 GMT</pubDate>
+      <dc:creator>Guardian Staff</dc:creator>
+      <category>The Guardian Long Read</category>
+      <source url="https://www.theguardian.com/news/series/the-long-read/rss">The Guardian Long Read</source>
+    </item>
+    <item>
+      <title>LiFO · Clint Eastwood (1930-2026): Ο τελευταίος φρουρός της μυθικής Αμερικής</title>
+      <link>https://www.lifo.gr/culture/cinema/klint-istgoynt-1930-2026-o-teleytaios-froyros-tis-mythikis-amerikis</link>
+      <guid isPermaLink="true">https://www.lifo.gr/culture/cinema/klint-istgoynt-1930-2026-o-teleytaios-froyros-tis-mythikis-amerikis</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:04 GMT</pubDate>
+      <category>LiFO</category>
+      <source url="https://www.lifo.gr/rss/culture">LiFO</source>
+    </item>
+    <item>
+      <title>LiFO · Σωφρόνης Σωφρονίου: «Το “Πατρίς, Θρησκεία, Οικογένεια” συνοδεύεται από άγρια αμορφωσιά»</title>
+      <link>https://www.lifo.gr/culture/vivlio/sofronis-sofronioy-patris-thriskeia-oikogeneia-synodeyetai-apo-agria-amorfosia</link>
+      <guid isPermaLink="true">https://www.lifo.gr/culture/vivlio/sofronis-sofronioy-patris-thriskeia-oikogeneia-synodeyetai-apo-agria-amorfosia</guid>
+      <pubDate>Thu, 24 Dec 2026 05:00:03 GMT</pubDate>
+      <category>LiFO</category>
+      <source url="https://www.lifo.gr/rss/culture">LiFO</source>
+    </item>
+    <item>
+      <title>Quanta Magazine · The Year Mathematics Changed Forever</title>
+      <link>https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/</link>
+      <guid isPermaLink="true">https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/</guid>
+      <pubDate>Wed, 23 Dec 2026 15:18:59 GMT</pubDate>
+      <dc:creator>Emily Buder</dc:creator>
+      <category>Quanta Magazine</category>
+      <source url="https://www.quantamagazine.org/feed/">Quanta Magazine</source>
+    </item>
+    <item>
+      <title>Γαστρονόμος · Το Δωδεκαήμερο των Χριστουγέννων: 12 μέρες, αιώνες παραδόσεων</title>
+      <link>https://www.gastronomos.gr/topikes-kouzines/ellada/to-dodekaimero-ton-christoygennon-12-meres-aiones-paradoseon/392494/</link>
+      <guid isPermaLink="true">https://www.gastronomos.gr/topikes-kouzines/ellada/to-dodekaimero-ton-christoygennon-12-meres-aiones-paradoseon/392494/</guid>
+      <pubDate>Fri, 18 Dec 2026 14:55:06 GMT</pubDate>
+      <dc:creator>Χρυσάνθη Δεβερίκου</dc:creator>
+      <category>Γαστρονόμος</category>
+      <source url="https://www.gastronomos.gr/topikes-kouzines/feed/">Γαστρονόμος</source>
+    </item>
     <item>
       <title>Outside · The Most Popular Outdoor Gear of 2026, According to Outside Readers</title>
       <link>https://www.outsideonline.com/outdoor-gear/gear-news/most-shopped-gear-outside-2026/</link>
